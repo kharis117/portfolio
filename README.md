@@ -1,2 +1,5 @@
 # portfolio
-my portfolio for the phantum tutorial
+my personal website, built with html and tailwind.
+-a bit a mystery and what the mystery is
+-links to what the mystery is
+
